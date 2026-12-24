@@ -16,7 +16,8 @@ API.interceptors.request.use((config) => {
 
 const wakeUpServer = async () => {
   try {
-    await API.get('/')
+    // await API.get('/')
+    await axios.get('https://jobtracker-backend-n5ht.onrender.com/health')
   } catch (err) {
     console.log('Server waking up...')
   }
